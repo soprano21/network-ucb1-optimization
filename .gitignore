@@ -1,16 +1,19 @@
-# Python bytecode
+# Python
 __pycache__/
 *.py[cod]
-*$py.class
-
-# Environments
 .venv/
-venv/
-ENV/
 
-# IDEs
-.vscode/
-.idea/
+# LaTeX
+*.aux
+*.log
+*.out
+rapport.pdf
+rapport.tex
+
+# Anciennes versions / Exclusions
+protocol.py
+main_original.py
+Rapport_IRSA_IATIC4_ABID.pdf
 
 # OS
 .DS_Store
